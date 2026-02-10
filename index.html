@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La Espiga Dorada — Panadería Mexicana Auténtica</title>
+  <meta name="description" content="La Espiga Dorada - Authentic Mexican Bakery in Taylorsville, Utah. El Sabor de México en Cada Mordida.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-brand">
+        <img src="images/logo.jpg" alt="La Espiga Dorada Logo" class="nav-logo">
+        <span class="nav-name">La Espiga Dorada</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#inicio" data-en="Home" data-es="Inicio">Inicio</a></li>
+        <li><a href="#pasteles" data-en="Cakes" data-es="Pasteles">Pasteles</a></li>
+        <li><a href="#nosotros" data-en="About Us" data-es="Nosotros">Nosotros</a></li>
+        <li><a href="#menu" data-en="Menu" data-es="Menú">Menú</a></li>
+        <li><a href="#resenas" data-en="Reviews" data-es="Reseñas">Reseñas</a></li>
+        <li><a href="#pedidos" data-en="Order" data-es="Pedidos">Pedidos</a></li>
+        <li><a href="#contacto" data-en="Contact" data-es="Contacto">Contacto</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="lang-toggle" id="langToggle" aria-label="Toggle Language">
+          <span class="lang-flag">🇺🇸</span>
+          <span class="lang-label">EN</span>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="inicio">
+    <div class="hero-bg-shapes">
+      <div class="hero-circle hero-circle-1"></div>
+      <div class="hero-circle hero-circle-2"></div>
+      <div class="hero-circle hero-circle-3"></div>
+    </div>
+    <div class="hero-container">
+      <div class="hero-content">
+        <p class="hero-badge" data-en="🌮 Authentic Mexican Bakery 🌮" data-es="🌮 Panadería Mexicana Auténtica 🌮">🌮 Panadería Mexicana Auténtica 🌮</p>
+        <h1 class="hero-title">La Espiga Dorada</h1>
+        <p class="hero-tagline" data-en="✨ The Taste of Mexico in Every Bite ✨" data-es="✨ El Sabor de México en Cada Mordida ✨">✨ El Sabor de México en Cada Mordida ✨</p>
+        <div class="hero-buttons">
+          <a href="#menu" class="btn btn-primary" data-en="🍰 See Our Menu" data-es="🍰 Ver Nuestro Menú">🍰 Ver Nuestro Menú</a>
+          <a href="#pedidos" class="btn btn-secondary" data-en="📞 Order Now" data-es="📞 Ordenar Ahora">📞 Ordenar Ahora</a>
+        </div>
+      </div>
+      <div class="hero-video-wrapper">
+        <div class="hero-video-frame">
+          <video id="heroVideo" autoplay loop muted playsinline>
+            <source src="images/pink-cake.mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+    </div>
+    <div class="papel-picado">
+      <div class="papel-picado-strip"></div>
+    </div>
+  </section>
+
+  <!-- ===================== CAKES SHOWCASE ===================== -->
+  <section class="cakes" id="pasteles">
+    <div class="container">
+      <h2 class="section-title" data-en="🎂 Our Specialty Cakes 🎂" data-es="🎂 Nuestros Pasteles Especiales 🎂">🎂 Nuestros Pasteles Especiales 🎂</h2>
+      <p class="section-subtitle" data-en="Made with love and authentic Mexican flavors" data-es="Hechos con amor y auténticos sabores mexicanos">Hechos con amor y auténticos sabores mexicanos</p>
+
+      <div class="cakes-grid">
+        <div class="cake-card cake-card-featured animate-in" data-accent="pink">
+          <div class="cake-img-wrap">
+            <img src="images/wedding-cake.jpeg" alt="Pastel de Bodas" loading="lazy">
+          </div>
+          <div class="cake-info">
+            <h3 data-en="Wedding Cakes" data-es="Pasteles de Bodas">Pasteles de Bodas</h3>
+            <p data-en="Elegant custom designs for your special day. Multi-tiered masterpieces with authentic Mexican flair." data-es="Diseños elegantes y personalizados para tu día especial. Obras maestras de varios pisos con auténtico estilo mexicano.">Diseños elegantes y personalizados para tu día especial. Obras maestras de varios pisos con auténtico estilo mexicano.</p>
+            <span class="cake-tag" data-en="💒 Custom Orders" data-es="💒 Pedidos Especiales">💒 Pedidos Especiales</span>
+          </div>
+        </div>
+
+        <div class="cake-card animate-in" data-accent="yellow">
+          <div class="cake-img-wrap">
+            <img src="images/birthday-cake.jpeg" alt="Pastel de Cumpleaños" loading="lazy">
+          </div>
+          <div class="cake-info">
+            <h3 data-en="Birthday Cakes" data-es="Pasteles de Cumpleaños">Pasteles de Cumpleaños</h3>
+            <p data-en="Make your celebration unforgettable with our colorful creations." data-es="Haz tu celebración inolvidable con nuestras coloridas creaciones.">Haz tu celebración inolvidable con nuestras coloridas creaciones.</p>
+            <span class="cake-tag" data-en="🎉 All Sizes" data-es="🎉 Todos los Tamaños">🎉 Todos los Tamaños</span>
+          </div>
+        </div>
+
+        <div class="cake-card animate-in" data-accent="teal">
+          <div class="cake-img-wrap">
+            <img src="images/tiramisu-cake.jpeg" alt="Pastel Tiramisu" loading="lazy">
+          </div>
+          <div class="cake-info">
+            <h3 data-en="Tiramisu Cake" data-es="Pastel Tiramisú">Pastel Tiramisú</h3>
+            <p data-en="Italian-Mexican fusion: creamy layers of coffee-soaked perfection." data-es="Fusión Italiano-Mexicana: cremosas capas de perfección bañadas en café.">Fusión Italiano-Mexicana: cremosas capas de perfección bañadas en café.</p>
+            <span class="cake-tag" data-en="☕ Fan Favorite" data-es="☕ Favorito del Público">☕ Favorito del Público</span>
+          </div>
+        </div>
+
+        <div class="cake-card animate-in" data-accent="orange">
+          <div class="cake-img-wrap">
+            <img src="images/fruit-tart.jpeg" alt="Tarta de Frutas" loading="lazy">
+          </div>
+          <div class="cake-info">
+            <h3 data-en="Fruit Tart" data-es="Tarta de Frutas">Tarta de Frutas</h3>
+            <p data-en="Fresh seasonal fruits on a buttery crust with vanilla pastry cream." data-es="Frutas frescas de temporada sobre una base de mantequilla con crema pastelera de vainilla.">Frutas frescas de temporada sobre una base de mantequilla con crema pastelera de vainilla.</p>
+            <span class="cake-tag" data-en="🍓 Seasonal" data-es="🍓 De Temporada">🍓 De Temporada</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="papel-picado papel-picado-alt">
+      <div class="papel-picado-strip"></div>
+    </div>
+  </section>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section class="about" id="nosotros">
+    <div class="container">
+      <h2 class="section-title" data-en="🌺 About Us 🌺" data-es="🌺 Sobre Nosotros 🌺">🌺 Sobre Nosotros 🌺</h2>
+      <p class="section-subtitle about-story" data-en="At La Espiga Dorada, we bring the authentic flavors of Mexico to Taylorsville, Utah. Every morning our ovens fill with the aromas of traditional recipes passed down through generations. We are a family business dedicated to baking with love, using premium ingredients to craft the bread and pastries that remind you of home." data-es="En La Espiga Dorada, traemos los auténticos sabores de México a Taylorsville, Utah. Cada mañana nuestros hornos se llenan con los aromas de recetas tradicionales transmitidas por generaciones. Somos un negocio familiar dedicado a hornear con amor, usando ingredientes premium para crear el pan y los postres que te recuerdan a casa.">En La Espiga Dorada, traemos los auténticos sabores de México a Taylorsville, Utah. Cada mañana nuestros hornos se llenan con los aromas de recetas tradicionales transmitidas por generaciones. Somos un negocio familiar dedicado a hornear con amor, usando ingredientes premium para crear el pan y los postres que te recuerdan a casa.</p>
+
+      <div class="features-grid">
+        <div class="feature-card animate-in" data-color="pink">
+          <div class="feature-icon">🥐</div>
+          <h3 data-en="Traditional Recipes" data-es="Recetas Tradicionales">Recetas Tradicionales</h3>
+          <p data-en="Authentic flavors from Mexico's finest baking traditions" data-es="Sabores auténticos de las mejores tradiciones panaderas de México">Sabores auténticos de las mejores tradiciones panaderas de México</p>
+        </div>
+        <div class="feature-card animate-in" data-color="yellow">
+          <div class="feature-icon">🌅</div>
+          <h3 data-en="Freshly Baked" data-es="Recién Horneado">Recién Horneado</h3>
+          <p data-en="Baked fresh every morning starting at the crack of dawn" data-es="Horneado fresco cada mañana desde el amanecer">Horneado fresco cada mañana desde el amanecer</p>
+        </div>
+        <div class="feature-card animate-in" data-color="teal">
+          <div class="feature-icon">👨‍👩‍👧‍👦</div>
+          <h3 data-en="Family Business" data-es="Negocio Familiar">Negocio Familiar</h3>
+          <p data-en="A family tradition of love, warmth, and community" data-es="Una tradición familiar de amor, calidez y comunidad">Una tradición familiar de amor, calidez y comunidad</p>
+        </div>
+        <div class="feature-card animate-in" data-color="orange">
+          <div class="feature-icon">⭐</div>
+          <h3 data-en="Premium Quality" data-es="Calidad Premium">Calidad Premium</h3>
+          <p data-en="Only the finest ingredients make it into our baked goods" data-es="Solo los mejores ingredientes entran en nuestros productos horneados">Solo los mejores ingredientes entran en nuestros productos horneados</p>
+        </div>
+      </div>
+    </div>
+    <div class="papel-picado">
+      <div class="papel-picado-strip"></div>
+    </div>
+  </section>
+
+  <!-- ===================== MENU ===================== -->
+  <section class="menu" id="menu">
+    <div class="container">
+      <h2 class="section-title" data-en="🍞 Our Menu 🍞" data-es="🍞 Nuestro Menú 🍞">🍞 Nuestro Menú 🍞</h2>
+      <p class="section-subtitle" data-en="Traditional Mexican pastries baked fresh daily" data-es="Pasteles mexicanos tradicionales horneados frescos diariamente">Pasteles mexicanos tradicionales horneados frescos diariamente</p>
+
+      <div class="menu-tabs">
+        <button class="menu-tab active" data-tab="panaderia" data-en="🥖 Bakery" data-es="🥖 Panadería">🥖 Panadería</button>
+        <button class="menu-tab" data-tab="postres" data-en="🍰 Desserts" data-es="🍰 Postres">🍰 Postres</button>
+      </div>
+
+      <div class="menu-content active" id="tab-panaderia">
+        <div class="menu-grid">
+          <div class="menu-card animate-in" data-accent="pink">
+            <div class="menu-card-emoji">🍞</div>
+            <h3>Conchas</h3>
+            <p data-en="Classic Mexican sweet bread with sugar shell topping" data-es="Pan dulce mexicano clásico con cubierta de azúcar">Pan dulce mexicano clásico con cubierta de azúcar</p>
+            <span class="menu-price">$1.50</span>
+          </div>
+          <div class="menu-card animate-in" data-accent="yellow">
+            <div class="menu-card-emoji">🥐</div>
+            <h3>Cuernos</h3>
+            <p data-en="Buttery Mexican-style croissants, light and flaky" data-es="Cuernos de mantequilla estilo mexicano, ligeros y hojaldrados">Cuernos de mantequilla estilo mexicano, ligeros y hojaldrados</p>
+            <span class="menu-price">$2.00</span>
+          </div>
+          <div class="menu-card animate-in" data-accent="teal">
+            <div class="menu-card-emoji">🍩</div>
+            <h3>Donas</h3>
+            <p data-en="Freshly made donuts with various toppings and glazes" data-es="Donas recién hechas con varios toppings y glaseados">Donas recién hechas con varios toppings y glaseados</p>
+            <span class="menu-price">$1.25</span>
+          </div>
+          <div class="menu-card animate-in" data-accent="orange">
+            <div class="menu-card-emoji">🥟</div>
+            <h3>Empanadas</h3>
+            <p data-en="Filled pastry turnovers with sweet or savory fillings" data-es="Empanadas rellenas con rellenos dulces o salados">Empanadas rellenas con rellenos dulces o salados</p>
+            <span class="menu-price">$2.50</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-content" id="tab-postres">
+        <div class="menu-grid">
+          <div class="menu-card animate-in" data-accent="pink">
+            <div class="menu-card-emoji">🍪</div>
+            <h3>Polvorones</h3>
+            <p data-en="Traditional Mexican shortbread cookies, melt in your mouth" data-es="Galletas de mantequilla mexicanas tradicionales que se deshacen en la boca">Galletas de mantequilla mexicanas tradicionales que se deshacen en la boca</p>
+            <span class="menu-price">$1.75</span>
+          </div>
+          <div class="menu-card animate-in" data-accent="yellow">
+            <div class="menu-card-emoji">🍰</div>
+            <h3>Tres Leches</h3>
+            <p data-en="Legendary three-milk cake soaked in sweet cream, topped with whipped cream" data-es="Legendario pastel de tres leches bañado en crema dulce, cubierto con crema batida">Legendario pastel de tres leches bañado en crema dulce, cubierto con crema batida</p>
+            <span class="menu-price" data-en="$4.50 / slice" data-es="$4.50 / rebanada">$4.50 / rebanada</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="papel-picado papel-picado-alt">
+      <div class="papel-picado-strip"></div>
+    </div>
+  </section>
+
+  <!-- ===================== REVIEWS ===================== -->
+  <section class="reviews" id="resenas">
+    <div class="container">
+      <h2 class="section-title" data-en="💬 What Our Customers Say 💬" data-es="💬 Lo Que Dicen Nuestros Clientes 💬">💬 Lo Que Dicen Nuestros Clientes 💬</h2>
+      <p class="section-subtitle" data-en="Real reviews from our beloved community" data-es="Reseñas reales de nuestra querida comunidad">Reseñas reales de nuestra querida comunidad</p>
+
+      <div class="reviews-grid">
+        <div class="review-card animate-in" data-accent="pink">
+          <div class="review-stars">⭐⭐⭐⭐⭐</div>
+          <p class="review-text" data-en="&quot;The best conchas I've ever had outside of Mexico! The flavors are so authentic and the bread is always perfectly fresh. My family comes here every weekend — it feels like home.&quot;" data-es="&quot;¡Las mejores conchas que he probado fuera de México! Los sabores son tan auténticos y el pan siempre está perfectamente fresco. Mi familia viene aquí cada fin de semana — se siente como en casa.&quot;">"¡Las mejores conchas que he probado fuera de México! Los sabores son tan auténticos y el pan siempre está perfectamente fresco. Mi familia viene aquí cada fin de semana — se siente como en casa."</p>
+          <div class="review-author">
+            <div class="review-avatar" style="background: #E91E63;">R</div>
+            <div>
+              <strong>Rosa M.</strong>
+              <span data-en="Loyal Customer" data-es="Cliente Leal">Cliente Leal</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card review-card-featured animate-in" data-accent="yellow">
+          <div class="review-stars">⭐⭐⭐⭐⭐</div>
+          <p class="review-text" data-en="&quot;We ordered our wedding cake from La Espiga Dorada and it was absolutely stunning! Not only was it beautiful, but the tres leches filling was the most delicious cake our guests had ever tasted. Thank you for making our day perfect!&quot;" data-es="&quot;Ordenamos nuestro pastel de bodas de La Espiga Dorada y ¡fue absolutamente impresionante! No solo era hermoso, sino que el relleno de tres leches fue el pastel más delicioso que nuestros invitados habían probado. ¡Gracias por hacer nuestro día perfecto!&quot;">"Ordenamos nuestro pastel de bodas de La Espiga Dorada y ¡fue absolutamente impresionante! No solo era hermoso, sino que el relleno de tres leches fue el pastel más delicioso que nuestros invitados habían probado. ¡Gracias por hacer nuestro día perfecto!"</p>
+          <div class="review-author">
+            <div class="review-avatar" style="background: #FFB300;">C</div>
+            <div>
+              <strong>Carlos G.</strong>
+              <span data-en="⭐ Featured Review" data-es="⭐ Reseña Destacada">⭐ Reseña Destacada</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card animate-in" data-accent="teal">
+          <div class="review-stars">⭐⭐⭐⭐⭐</div>
+          <p class="review-text" data-en="&quot;I drive 30 minutes just to buy their empanadas and polvorones. The quality is unmatched in the entire Salt Lake area. The staff is always so warm and welcoming. Truly a gem!&quot;" data-es="&quot;Manejo 30 minutos solo para comprar sus empanadas y polvorones. La calidad es inigualable en toda el área de Salt Lake. El personal siempre es tan cálido y acogedor. ¡Verdaderamente una joya!&quot;">"Manejo 30 minutos solo para comprar sus empanadas y polvorones. La calidad es inigualable en toda el área de Salt Lake. El personal siempre es tan cálido y acogedor. ¡Verdaderamente una joya!"</p>
+          <div class="review-author">
+            <div class="review-avatar" style="background: #00897B;">L</div>
+            <div>
+              <strong>Lupita S.</strong>
+              <span data-en="Verified Customer" data-es="Cliente Verificada">Cliente Verificada</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="papel-picado">
+      <div class="papel-picado-strip"></div>
+    </div>
+  </section>
+
+  <!-- ===================== ORDER FORM ===================== -->
+  <section class="order" id="pedidos">
+    <div class="container">
+      <h2 class="section-title" data-en="🎉 Place Your Order 🎉" data-es="🎉 Haz Tu Pedido 🎉">🎉 Haz Tu Pedido 🎉</h2>
+      <p class="section-subtitle" data-en="Order ahead for pickup or custom cake requests!" data-es="¡Ordena por adelantado para recoger o solicita pasteles personalizados!">¡Ordena por adelantado para recoger o solicita pasteles personalizados!</p>
+
+      <form class="order-form animate-in" id="orderForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name" data-en="Your Name" data-es="Tu Nombre">Tu Nombre</label>
+            <input type="text" id="name" required placeholder="María García" data-en-placeholder="María García" data-es-placeholder="María García">
+          </div>
+          <div class="form-group">
+            <label for="phone" data-en="Phone Number" data-es="Número de Teléfono">Número de Teléfono</label>
+            <input type="tel" id="phone" required placeholder="(801) 555-1234" data-en-placeholder="(801) 555-1234" data-es-placeholder="(801) 555-1234">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="email" data-en="Email" data-es="Correo Electrónico">Correo Electrónico</label>
+            <input type="email" id="email" placeholder="maria@ejemplo.com" data-en-placeholder="maria@example.com" data-es-placeholder="maria@ejemplo.com">
+          </div>
+          <div class="form-group">
+            <label for="date" data-en="Pickup Date" data-es="Fecha de Recogida">Fecha de Recogida</label>
+            <input type="date" id="date" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="orderType" data-en="Order Type" data-es="Tipo de Pedido">Tipo de Pedido</label>
+          <select id="orderType" required>
+            <option value="" data-en="Select an option..." data-es="Selecciona una opción...">Selecciona una opción...</option>
+            <option value="pan" data-en="🥖 Bakery Items" data-es="🥖 Pan y Panadería">🥖 Pan y Panadería</option>
+            <option value="pastel" data-en="🎂 Custom Cake" data-es="🎂 Pastel Personalizado">🎂 Pastel Personalizado</option>
+            <option value="evento" data-en="🎉 Event / Catering" data-es="🎉 Evento / Catering">🎉 Evento / Catering</option>
+            <option value="otro" data-en="📦 Other" data-es="📦 Otro">📦 Otro</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message" data-en="Order Details" data-es="Detalles del Pedido">Detalles del Pedido</label>
+          <textarea id="message" rows="4" required placeholder="Cuéntanos qué necesitas..." data-en-placeholder="Tell us what you need..." data-es-placeholder="Cuéntanos qué necesitas..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-submit">
+          <span data-en="🎊 Send Order Request 🎊" data-es="🎊 Enviar Pedido 🎊">🎊 Enviar Pedido 🎊</span>
+        </button>
+      </form>
+    </div>
+    <div class="papel-picado papel-picado-alt">
+      <div class="papel-picado-strip"></div>
+    </div>
+  </section>
+
+  <!-- ===================== GALLERY ===================== -->
+  <section class="gallery" id="galeria">
+    <div class="container">
+      <h2 class="section-title" data-en="📸 Gallery 📸" data-es="📸 Galería 📸">📸 Galería 📸</h2>
+      <p class="section-subtitle" data-en="A taste with your eyes first" data-es="Una probadita con los ojos primero">Una probadita con los ojos primero</p>
+
+      <div class="gallery-grid">
+        <div class="gallery-item animate-in">
+          <img src="images/wedding-cake.jpeg" alt="Pastel de Bodas" loading="lazy">
+          <div class="gallery-overlay">
+            <span data-en="Wedding Cake" data-es="Pastel de Bodas">Pastel de Bodas</span>
+          </div>
+        </div>
+        <div class="gallery-item animate-in">
+          <img src="images/birthday-cake.jpeg" alt="Pastel de Cumpleaños" loading="lazy">
+          <div class="gallery-overlay">
+            <span data-en="Birthday Cake" data-es="Pastel de Cumpleaños">Pastel de Cumpleaños</span>
+          </div>
+        </div>
+        <div class="gallery-item animate-in">
+          <img src="images/tiramisu-cake.jpeg" alt="Pastel Tiramisú" loading="lazy">
+          <div class="gallery-overlay">
+            <span data-en="Tiramisu Cake" data-es="Pastel Tiramisú">Pastel Tiramisú</span>
+          </div>
+        </div>
+        <div class="gallery-item animate-in">
+          <img src="images/fruit-tart.jpeg" alt="Tarta de Frutas" loading="lazy">
+          <div class="gallery-overlay">
+            <span data-en="Fruit Tart" data-es="Tarta de Frutas">Tarta de Frutas</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="papel-picado">
+      <div class="papel-picado-strip"></div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section class="contact" id="contacto">
+    <div class="container">
+      <h2 class="section-title" data-en="📍 Visit Us 📍" data-es="📍 Visítanos 📍">📍 Visítanos 📍</h2>
+      <p class="section-subtitle" data-en="We'd love to see you! Come in for some fresh pan dulce." data-es="¡Nos encantaría verte! Ven por un pan dulce fresquecito.">¡Nos encantaría verte! Ven por un pan dulce fresquecito.</p>
+
+      <div class="contact-grid">
+        <div class="contact-card animate-in" data-accent="pink">
+          <div class="contact-icon">📍</div>
+          <h3 data-en="Address" data-es="Dirección">Dirección</h3>
+          <p>2292 W 5400 S<br>Taylorsville, UT 84129</p>
+          <a href="https://maps.google.com/?q=2292+W+5400+S+Taylorsville+UT+84129" target="_blank" rel="noopener" class="contact-link" data-en="Get Directions →" data-es="Cómo Llegar →">Cómo Llegar →</a>
+        </div>
+
+        <div class="contact-card animate-in" data-accent="yellow">
+          <div class="contact-icon">🕐</div>
+          <h3 data-en="Hours" data-es="Horario">Horario</h3>
+          <p data-en="Mon - Sat: 6:00am - 8:00pm<br>Sunday: 7:00am - 6:00pm" data-es="Lun - Sáb: 6:00am - 8:00pm<br>Domingo: 7:00am - 6:00pm">Lun - Sáb: 6:00am - 8:00pm<br>Domingo: 7:00am - 6:00pm</p>
+        </div>
+
+        <div class="contact-card animate-in" data-accent="teal">
+          <div class="contact-icon">📞</div>
+          <h3 data-en="Phone" data-es="Teléfono">Teléfono</h3>
+          <p><a href="tel:+18018096512">(801) 809-6512</a></p>
+          <p class="contact-note" data-en="Call or text us!" data-es="¡Llámanos o envía un mensaje!">¡Llámanos o envía un mensaje!</p>
+        </div>
+
+        <div class="contact-card animate-in" data-accent="orange">
+          <div class="contact-icon">💬</div>
+          <h3 data-en="Social Media" data-es="Redes Sociales">Redes Sociales</h3>
+          <div class="contact-social">
+            <a href="https://www.instagram.com/laespigadoradaut" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+            </a>
+            <a href="https://www.tiktok.com/@laespigadoradautah" target="_blank" rel="noopener" aria-label="TikTok">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 00-.79-.05A6.34 6.34 0 003.15 15.2a6.34 6.34 0 0010.86 4.46V13.2a8.16 8.16 0 005.58 2.17v-3.45a4.85 4.85 0 01-4-2.22V6.69h4z"/></svg>
+            </a>
+          </div>
+          <p class="contact-handles">@laespigadoradaut</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="footer-picado">
+      <div class="papel-picado-strip"></div>
+    </div>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="images/logo.jpg" alt="La Espiga Dorada" class="footer-logo">
+          <h3>La Espiga Dorada</h3>
+          <p data-en="The Taste of Mexico in Every Bite" data-es="El Sabor de México en Cada Mordida">El Sabor de México en Cada Mordida</p>
+        </div>
+
+        <div class="footer-links">
+          <h4 data-en="Quick Links" data-es="Enlaces Rápidos">Enlaces Rápidos</h4>
+          <ul>
+            <li><a href="#inicio" data-en="Home" data-es="Inicio">Inicio</a></li>
+            <li><a href="#pasteles" data-en="Cakes" data-es="Pasteles">Pasteles</a></li>
+            <li><a href="#menu" data-en="Menu" data-es="Menú">Menú</a></li>
+            <li><a href="#pedidos" data-en="Order" data-es="Pedidos">Pedidos</a></li>
+            <li><a href="#contacto" data-en="Contact" data-es="Contacto">Contacto</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact">
+          <h4 data-en="Contact" data-es="Contacto">Contacto</h4>
+          <p>2292 W 5400 S</p>
+          <p>Taylorsville, UT 84129</p>
+          <p><a href="tel:+18018096512">(801) 809-6512</a></p>
+        </div>
+
+        <div class="footer-social">
+          <h4 data-en="Follow Us" data-es="Síguenos">Síguenos</h4>
+          <div class="footer-social-links">
+            <a href="https://www.instagram.com/laespigadoradaut" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" width="32" height="32" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+            </a>
+            <a href="https://www.tiktok.com/@laespigadoradautah" target="_blank" rel="noopener" aria-label="TikTok">
+              <svg viewBox="0 0 24 24" width="32" height="32" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 00-.79-.05A6.34 6.34 0 003.15 15.2a6.34 6.34 0 0010.86 4.46V13.2a8.16 8.16 0 005.58 2.17v-3.45a4.85 4.85 0 01-4-2.22V6.69h4z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 La Espiga Dorada. <span data-en="All rights reserved." data-es="Todos los derechos reservados.">Todos los derechos reservados.</span></p>
+        <p class="footer-tagline" data-en="Made with 🤍 in Taylorsville, Utah" data-es="Hecho con 🤍 en Taylorsville, Utah">Hecho con 🤍 en Taylorsville, Utah</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast">
+    <span class="toast-icon">✅</span>
+    <span class="toast-msg" id="toastMsg" data-en="Order sent successfully!" data-es="¡Pedido enviado exitosamente!">¡Pedido enviado exitosamente!</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
